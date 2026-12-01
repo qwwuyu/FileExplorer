@@ -1,5 +1,3 @@
-[前端仓库地址](https://github.com/qwwuyu/FileExplorer-Web)
-
 [更新日志以及下载](https://github.com/qwwuyu/FileExplorer/releases)
 
 已有功能
