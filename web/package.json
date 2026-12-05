@@ -157,7 +157,7 @@
   },
   "devDependencies": {
     "babel-plugin-import": "^1.13.3",
-    "http-proxy-middleware": "^2.0.6",
+    "http-proxy-middleware": "^2.0.12",
     "less": "^4.1.2",
     "less-loader": "^10.2.0",
     "node-sass": "^7.0.1",
