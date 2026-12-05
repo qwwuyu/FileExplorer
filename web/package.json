@@ -161,7 +161,7 @@
     "less": "^4.1.2",
     "less-loader": "^10.2.0",
     "node-sass": "^7.0.1",
-    "stylus": "^0.56.0",
+    "stylus": "^0.64.0",
     "stylus-loader": "^6.2.0",
     "ts-loader": "^9.4.2",
     "typescript": "^5.0.4"
